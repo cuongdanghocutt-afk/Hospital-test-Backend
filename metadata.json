@@ -1,0 +1,6 @@
+{
+  "name": "DT01 Hospital Backend Dashboard",
+  "description": "Bảng điều khiển trình diễn Backend Hệ thống Quản lý Bệnh viện DT01 với biểu đồ doanh thu, tồn kho FEFO, kiểm soát kê đơn BR03/BR05 và nhật ký kiểm toán JSONB BR06.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
